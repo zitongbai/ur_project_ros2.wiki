@@ -10,3 +10,4 @@ Hope it would help you develop your own robot. :smiley:
 
 # Installation
 
+Follow the guide [here](https://github.com/zitongbai/ur_project_ros2/wiki/Installation).
