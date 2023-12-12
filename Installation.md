@@ -1,0 +1,14 @@
+# Environment
+
+* Ubuntu 22.04
+* ROS2 Humble
+
+# Dependence
+
+Before building the project, make sure you have the following dependences installed. 
+
+* [moveit2](https://moveit.picknik.ai/main/index.html)
+* [ros2_control](https://control.ros.org/master/index.html)
+* [Universal_Robots_ROS2_Driver](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver/tree/humble), you can download it as guided [here](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver/tree/humble?tab=readme-ov-file#install-from-binary-packages).
+
+There are some other dependences needed in each subproject. Please refer to the corresponding pages.
