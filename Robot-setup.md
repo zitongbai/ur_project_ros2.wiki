@@ -19,6 +19,7 @@ insteal of:
 ```xml
 <mesh filename="package://robotiq_description/xxx"/>
 ```
+The last way would make gazebo fail to load your urdf file :cry:. 
 
 # What you need to rewrite when you put different robot together
 
