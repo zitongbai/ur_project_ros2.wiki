@@ -31,3 +31,9 @@ It would cause error that is hard to find. For example: [Unable to parse the val
 * controllers.yaml (used for ros2 control `controller_manager` or `libgazebo_ros2_control.so`)
 * initial_positions.yaml (used for ros2 control, it would affect the `<state_interface>` in `<ros2_control>` tag in urdf)
 * 
+
+# Multi robot setup
+
+* Use prefix for link and joint.
+* Add prefix to blocks like `ros2_control` tag
+* Use xacro property, argument, etc. to make your code clear and readable.
