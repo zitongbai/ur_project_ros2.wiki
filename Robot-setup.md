@@ -21,6 +21,11 @@ insteal of:
 ```
 The last way would make gazebo fail to load your urdf file :cry:. 
 
+## Avoid using `:` in xacro comment
+It would cause error that is hard to find. For example: [Unable to parse the value of parameter robot_description as yaml](https://answers.ros.org/question/417369/caught-exception-in-launch-see-debug-for-traceback-unable-to-parse-the-value-of-parameter-robot_description-as-yaml/)
+
+
+
 # What you need to rewrite when you put different robot together
 
 * controllers.yaml (used for ros2 control `controller_manager` or `libgazebo_ros2_control.so`)
