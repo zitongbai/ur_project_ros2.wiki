@@ -37,3 +37,9 @@ It would cause error that is hard to find. For example: [Unable to parse the val
 * Use prefix for link and joint.
 * Add prefix to blocks like `ros2_control` tag
 * Use xacro property, argument, etc. to make your code clear and readable.
+
+## For some gazebo plugins
+
+Sometimes it is better to add gazebo plugin tag in low level robot description files to make your code clear. But for some plugins like `libgazebo_ros2_control.so` and `libgazebo_grasp_fix.so`, it is better to only load them once at the top level description file, this is because: 
+* `libgazebo_ros2_control.so` requires `controllers.yaml` for controller manager, which may contain joints with different prefix, but it seems not common to pass parameters to yaml files to change the prefix.
+* `libgazebo_grasp_fix.so`: https://github.com/JenniferBuehler/gazebo-pkgs/issues/2#issuecomment-319747463
