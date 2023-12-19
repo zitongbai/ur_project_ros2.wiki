@@ -43,3 +43,19 @@ It would cause error that is hard to find. For example: [Unable to parse the val
 Sometimes it is better to add gazebo plugin tag in low level robot description files to make your code clear. But for some plugins like `libgazebo_ros2_control.so` and `libgazebo_grasp_fix.so`, it is better to only load them once at the top level description file, this is because: 
 * `libgazebo_ros2_control.so` requires `controllers.yaml` for controller manager, which may contain joints with different prefix, but it seems not common to pass parameters to yaml files to change the prefix.
 * `libgazebo_grasp_fix.so`: https://github.com/JenniferBuehler/gazebo-pkgs/issues/2#issuecomment-319747463
+
+# How to import your own 3D model into gazebo
+
+In the `package.xml` of your package, add the following: 
+```xml
+  <export>
+    <build_type>ament_cmake</build_type>
+    <!-- gazebo_ros_paths_plugin automatically adds these to
+    GAZEBO_PLUGIN_PATH and GAZEBO_MODEL_PATH when you do this export inside
+    the package.xml file. You can than use URIs of type model://my_package/stuff. -->
+    <!-- https://answers.gazebosim.org/question/6568/uri-paths-to-packages-in-the-sdf-model-file/ -->
+    <gazebo_ros                                                                 
+        gazebo_plugin_path="${prefix}/lib"
+        gazebo_model_path="${prefix}/.." /> 
+  </export>
+```
